@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen
+
+# only for this PC
+.cargo/
+.claude/
+electron-old/
+/Glossy Pink Gallery Icon with Flower.png
+*.log
+.env*
